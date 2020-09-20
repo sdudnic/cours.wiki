@@ -9,6 +9,7 @@
 ###  Exercice 102 Etude d’un diagramme de classe 
 ###  Exercice 103 Etude d’un texte 
 ###  Exercice 104 Etude d’un diagramme de classe 
+###  Exercice 105 [?]
 
 ## TP 2 – INTRODUCTION AU LANGAGE C++
 ### Exercice 200 Entrées/sorties 
