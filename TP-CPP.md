@@ -24,6 +24,8 @@
 ### Exercice 209 Tableau multi dimensionnels 
 
 ## TP 3 – CLASSES ET OBJETS
+* Classes et Objects en C++, bref aperçu, [link](https://www.w3schools.com/cpp/cpp_classes.asp)
+
 ### Exercice 300 Création d’une classe simple 
 ### Exercice 301 Création d’un compteur 
 ### Exercice 302 Création d’une classe Complexe 
@@ -31,8 +33,14 @@
 ### Exercice 304 Classes et agrégation 
 
 ## TP 4 – CONTENEURS DE LA STL (VECTOR, STACK, AND QUEUE)
+* classe vecteur, [link](http://www.progmatique.fr/article-10-Cpp-classe-vector-stl.html)
+* pointeurs, bref aperçu, [link](https://www.w3schools.com/cpp/cpp_pointers.asp) 
+
 ### Exercice 400 Découverte du vecteur
-### Exercice 401 Vecteurs, classes et pointeurs 
+
+### Exercice 401 Vecteurs, classes et pointeurs
+* exemple de correction, [link](https://rextester.com/GBQWC30515)
+
 ### Exercice 402 Utilisation d’une pile 
 ### Exercice 403 Utilisation d’une file 
 ### Exercice 404 Utilisation d’un conteneur associatif 
