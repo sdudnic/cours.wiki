@@ -39,7 +39,7 @@
 ### Exercice 400 Découverte du vecteur
 
 ### Exercice 401 Vecteurs, classes et pointeurs
-* exemple de correction, [link](https://rextester.com/GBQWC30515)
+* exemple de correction, [link](https://rextester.com/GBQWC30515), [link 2](https://ideone.com/tqvVFe)
 
 ### Exercice 402 Utilisation d’une pile 
 ### Exercice 403 Utilisation d’une file 
