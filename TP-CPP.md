@@ -37,6 +37,7 @@
 * pointeurs, bref aperçu, [link](https://www.w3schools.com/cpp/cpp_pointers.asp) 
 
 ### Exercice 400 Découverte du vecteur
+* générer un numéro aléatoire: [#include <cstdlib> rand()](http://www.cplusplus.com/reference/cstdlib/rand/) 
 
 ### Exercice 401 Vecteurs, classes et pointeurs
 * exemple de correction, [link](https://rextester.com/GBQWC30515), [link 2](https://ideone.com/tqvVFe)
