@@ -66,14 +66,15 @@
 ### Exercice 710 - Niveau 3
 * exemple de correction, [link](https://ideone.com/6ycL5g)
 
-## 8. SOUS-PROGRAMMES ET PASSAGE DES PARAMETRES PAR VALEUR
+## 8. SOUS-PROGRAMMES ET PASSAGE DES PARAMÈTRES PAR VALEUR
 ### Exercice 801 - Niveau 1
 ### Exercice 802 - Niveau 2
 ### Exercice 803 - Niveau 2
 ### Exercice 804 - Niveau 2
 
-## 9. POINTEURS ET PASSAGE DES PARAMETRES PAR ADRESSE
-### Exercice 901 - Niveau 1
+## 9. POINTEURS ET PASSAGE DES PARAMÈTRES PAR ADRESSE
+### Exercice 901 - Niveau 1, [exemple](https://ideone.com/reXZG2)
+priorité des opérateurs, [ici](https://www.ltam.lu/cours-c/prg-c36.htm)
 ### Exercice 902 - Niveau 1
 ### Exercice 903 - Niveau 1
 ### Exercice 904 - Niveau 1
