@@ -108,6 +108,7 @@ priorité des opérateurs, [ici](https://www.ltam.lu/cours-c/prg-c36.htm)
 ### Exercice 1204 - Niveau 2
 ### TP : niveau 2
 ## 13. STRUCTURES
+* théorie sur les structs [ici](https://zestedesavoir.com/tutoriels/755/le-langage-c-1/1043_aggregats-memoire-et-fichiers/4279_structures/)
 ### Exercice 1301 - Niveau 1
 ### Exercice 1302 - Niveau 1
 ### Exercice 1303 - Niveau 2
